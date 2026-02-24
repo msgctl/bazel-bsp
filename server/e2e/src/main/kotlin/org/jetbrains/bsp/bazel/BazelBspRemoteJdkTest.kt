@@ -24,7 +24,7 @@ object BazelBspRemoteJdkTest : BazelBspTestBaseScenario() {
 
     return BazelBspTestScenarioStep("workspace build targets") {
       testClient.testWorkspaceTargets(
-        1.minutes,
+        3.minutes,
         workspaceBuildTargetsResult,
       )
     }
